@@ -1,0 +1,24 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE and tool caches
+.aicb/
+*.log
+node_modules/
+
+# Agent runtimes, frameworks, and caches
+**/abc/agent/
+**/abc/.agents/
+**/abc/.aicb/
+**/abc/.claude/
+**/abc/.claude-flow/
+**/abc/.codex/
+**/abc/.swarm/
+**/abc/ruvector.db
+**/abc/skills-lock.json
+**/abc/.mcp.json
+**/abc/AGENTS.md
+**/abc/CLAUDE.md
+**/abc/.gitignore

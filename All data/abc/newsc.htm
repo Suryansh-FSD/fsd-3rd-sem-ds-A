@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        #box{
+            color:white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px;
+            width: 300px;
+            background-color: rgb(95, 57, 57);
+            border: 2px solid aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <div id="box" onmousedown="eventcall()">
+        Click or press inside this box
+    </div>
+    
+    <script>
+   function eventcall(){
+    alert("There are some events happening in the school");
+   }
+   function basketball(){
+    alert("Basket ball event!!")
+   }
+
+    </script>
+
+</body>
+</html>
+
