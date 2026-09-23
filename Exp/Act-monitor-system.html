@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Activity Monitor System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Activity Monitoring System</h1>
+        </header>
+
+        <main>
+
+            <div id="status-display">System ready. Click an action below to monitor student activities.</div>
+
+            <section class="section-box" id="student-controls">
+                <h2>Student Actions</h2>
+                <div class="form-group">
+                    <label for="student-name">Student Name:</label>
+                    <input type="text" id="student-name" placeholder="Enter student name" value="Suryansh Dixit">
+                </div>
+
+                <div class="btn-group">
+
+                    <button class="btn-primary" onclick="loginStudent()">Login</button>
+                    
+
+                    <button class="btn-success" onclick="checkAssignment()">Check Assignment</button>
+                    <button class="btn-success" onclick="submitAssignment()">Submit Assignment</button>
+
+
+                    <button class="btn-warning" onclick="logoutStudent()">Logout</button>
+
+
+                    <button class="btn-danger" onclick="exitApplication()">Exit</button>
+                </div>
+            </section>
+
+
+            <section class="section-box" id="dashboard">
+                <h2>Dashboard</h2>
+                <div id="metrics">
+                    <p>Total Activities: <span id="total-activities">0</span></p>
+                    <p>Pending Activities: <span id="pending-activities">0</span></p>
+                    <p>Completed Activities: <span id="completed-activities">0</span></p>
+                </div>
+                <button onclick="generateReport()">Generate Report</button>
+            </section>
+            <section class="section-box" id="activity-list">
+                <h2>Activity List</h2>
+                <ul id="activities">
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
